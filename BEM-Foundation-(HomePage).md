@@ -1,6 +1,8 @@
-# BEM Foundation 
+# BEM Foundation    
 The name of the token offered by BEM Foundation. The [BEMT](https://beminfo.io/) token is used instead of money for participants in all entrepreneurship and job creation plans and all programs designed by the foundation...
 A foundation consisting of ​blockchain specialists and experts in marketing and market creation.
+
+ ![BEMT Logo s](https://coin.top/production/upload/logo/TBp6ZMzkxci5o4sJjFa6Fo9Wy36gcubQLW.jpeg?t=1604831238622)
 #  BEMT token
 BEMT stands for ‘Best Economic Money Token’.
 BEMT is a token that was launched on the Tron [Blockchain](https://tronscan.io/#/). BEMT is a  token. BEMT has inherited all features of TRX, its most remarkable ones being high transaction speed and low transaction costs.
